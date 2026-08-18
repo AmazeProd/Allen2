@@ -1,0 +1,6 @@
+{
+  "name": "Frozen Ice Palace Birthday",
+  "description": "A magical Frozen-themed 3D birthday celebration experience featuring Elsa's winter kingdom, shimmering snowfall, aurora borealis, crystalline soundscapes, secret frost cards, and snowflake magic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
